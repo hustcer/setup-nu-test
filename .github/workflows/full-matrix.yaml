@@ -31,7 +31,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        os: [windows-latest, macos-latest, ubuntu-latest]
+        os: [windows-latest, ubuntu-26.04, ubuntu-latest]
         # The "full" feature was removed for Nu after v0.93.1, try to use "default" feature instead.
         ver: [0.117.0, 0.116.1, 0.115.0]
 

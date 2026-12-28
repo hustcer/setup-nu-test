@@ -8,6 +8,8 @@ def install-skill [] {
     npm i -g @s8fy/xdoc | complete
     npm i -g @s8fy/emf2svg | complete
     npm i -g @s8fy/pptx-viewer | complete
+    npm i -g @s8fy/pptx-writer | complete
+    npm i -g @s8fy/pptx-review | complete
     npm i -g @s8fy/pptx-converter | complete
     npm i -g @s8fy/pptx-viewer-react | complete
     npx skills add -y -g $REPO --skill $SKILL -a ...$AGENTS | complete
@@ -19,6 +21,8 @@ def remove-skill [] {
   npm un -g @s8fy/xdoc | complete
   npm un -g @s8fy/emf2svg | complete
   npm un -g @s8fy/pptx-viewer | complete
+  npm un -g @s8fy/pptx-writer | complete
+  npm un -g @s8fy/pptx-review | complete
   npm un -g @s8fy/pptx-converter | complete
   npm un -g @s8fy/pptx-viewer-react | complete
 }
